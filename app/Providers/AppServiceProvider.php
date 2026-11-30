@@ -29,7 +29,7 @@ class AppServiceProvider extends ServiceProvider
         Paginator::useTailwind();
 
         // Share common data with frontend views
-        View::composer(['frontend.*', 'components.*', 'layouts.frontend'], function ($view) {
+        View::composer(['frontend.*', 'components.*', 'layouts.frontend', 'layouts.simpel-pwa', 'simpel-admin.*', 'layouts.simpel-admin'], function ($view) {
             if (Schema::hasTable('menus') && Schema::hasTable('settings')) {
                 $navMenus = Cache::remember('nav_menus', 3600, function () {
                     return Menu::indukAktif()->get();

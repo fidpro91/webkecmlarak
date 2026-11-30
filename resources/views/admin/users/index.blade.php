@@ -44,8 +44,8 @@
                             </td>
                             <td class="py-3.5 px-4 font-mono text-slate-700">{{ $user->email }}</td>
                             <td class="py-3.5 px-4 text-center">
-                                <span class="px-2.5 py-1 rounded-full text-[10px] font-bold {{ $user->isSuperAdmin() ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-800' }}">
-                                    {{ $user->role === 'super_admin' ? 'Super Admin' : 'Admin Operator' }}
+                                <span class="px-2.5 py-1 rounded-full text-[10px] font-bold {{ $user->isSuperAdmin() ? 'bg-amber-100 text-amber-800' : ($user->isSimpelVerifier() ? 'bg-indigo-100 text-indigo-800' : 'bg-emerald-100 text-emerald-800') }}">
+                                    {{ $user->role_label }}
                                 </span>
                             </td>
                             <td class="py-3.5 px-4 text-slate-400">

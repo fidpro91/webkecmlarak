@@ -198,6 +198,7 @@
                         <a href="{{ route('articles.index') }}" class="px-3 py-2 rounded-lg hover:text-emerald-700 transition">Berita</a>
                         <a href="{{ route('villages.index') }}" class="px-3 py-2 rounded-lg hover:text-emerald-700 transition">Data Desa</a>
                         <a href="{{ route('services.index') }}" class="px-3 py-2 rounded-lg hover:text-emerald-700 transition">Layanan</a>
+                        <a href="{{ route('simpel.index') }}" class="px-3 py-2 rounded-lg hover:text-emerald-700 transition">Simpel</a>
                         <a href="{{ route('downloads.index') }}" class="px-3 py-2 rounded-lg hover:text-emerald-700 transition">Download</a>
                         <a href="{{ route('galleries.index') }}" class="px-3 py-2 rounded-lg hover:text-emerald-700 transition">Galeri</a>
                         <a href="{{ route('contact.index') }}" class="px-3 py-2 rounded-lg hover:text-emerald-700 transition">Kontak</a>
@@ -351,6 +352,7 @@
                         <li><a href="{{ route('profile') }}" class="text-rose-100/90 hover:text-amber-300 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-amber-400"></i> Profil & Visi Misi</a></li>
                         <li><a href="{{ route('villages.index') }}" class="text-rose-100/90 hover:text-amber-300 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-amber-400"></i> Data 15 Desa</a></li>
                         <li><a href="{{ route('services.index') }}" class="text-rose-100/90 hover:text-amber-300 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-amber-400"></i> Layanan PATEN</a></li>
+                        <li><a href="{{ route('simpel.index') }}" class="text-rose-100/90 hover:text-amber-300 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-amber-400"></i> Aplikasi Pelayanan Simpel</a></li>
                         <li><a href="{{ route('articles.index') }}" class="text-rose-100/90 hover:text-amber-300 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-amber-400"></i> Berita & Kegiatan</a></li>
                         <li><a href="{{ route('downloads.index') }}" class="text-rose-100/90 hover:text-amber-300 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-amber-400"></i> Unduhan Dokumen SOP</a></li>
                         <li><a href="{{ route('statistics.index') }}" class="text-rose-100/90 hover:text-amber-300 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-amber-400"></i> Statistik Kependudukan</a></li>

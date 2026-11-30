@@ -1,0 +1,54 @@
+{
+  "id": "/layanan/simpel",
+  "name": "Simpel - SILAYAN Kecamatan Mlarak",
+  "short_name": "Simpel Mlarak",
+  "description": "Aplikasi Pelayanan Terpadu Kecamatan Mlarak (SILAYAN MLARAK): 7 Layanan Administrasi Kependudukan & Rekomendasi Camat.",
+  "start_url": "/layanan/simpel",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#5c0c16",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "/images/simpel-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/simpel-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pencatatan Kelahiran (KLH)",
+      "short_name": "Kelahiran",
+      "url": "/layanan/simpel?layanan=KLH",
+      "icons": [{ "src": "/images/simpel-icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Pencetakan Kartu Keluarga (KK)",
+      "short_name": "Kartu Keluarga",
+      "url": "/layanan/simpel?layanan=KK",
+      "icons": [{ "src": "/images/simpel-icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Rekomendasi SKTM",
+      "short_name": "SKTM",
+      "url": "/layanan/simpel?layanan=SKTM",
+      "icons": [{ "src": "/images/simpel-icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Lacak Berkas Layanan",
+      "short_name": "Lacak Berkas",
+      "url": "/layanan/simpel?tab=lacak",
+      "icons": [{ "src": "/images/simpel-icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
+

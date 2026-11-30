@@ -19,7 +19,25 @@
     </div>
 
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
-        
+
+        <!-- Akses Cepat Aplikasi Pelayanan Simpel -->
+        <div class="bg-gradient-to-r from-[#5c0c16] via-[#6e101c] to-emerald-900 rounded-2xl p-6 sm:p-7 text-white shadow-lg border border-[#7a1220] flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
+            <div class="space-y-1.5">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 text-[11px] font-bold uppercase tracking-wider border border-amber-400/30">
+                    <i class="fa-solid fa-bolt"></i> Layanan Baru • SILAYAN Mlarak
+                </span>
+                <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight">Aplikasi Pelayanan Simpel (7 Shortcut Layanan)</h2>
+                <p class="text-xs sm:text-sm text-rose-100/90 max-w-2xl">
+                    Akses cepat 7 layanan unggulan (Kelahiran, Kartu Keluarga, Pindah, Kematian, Dispensasi Nikah, SKTM, dan Legalisasi Model C PNS) sesuai SPP Tahun 2026.
+                </p>
+            </div>
+            <a href="{{ route('simpel.index') }}"
+               class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow-md transition transform hover:-translate-y-0.5 flex-shrink-0">
+                <span>Buka Aplikasi Simpel</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+        </div>
+
         <!-- Search Bar -->
         <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
             <form action="{{ route('services.index') }}" method="GET" class="w-full sm:w-96 flex items-center relative">

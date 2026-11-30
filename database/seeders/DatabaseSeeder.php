@@ -450,14 +450,34 @@ class DatabaseSeeder extends Seeder
             'status' => true,
         ]);
 
-        // Menu 5: Layanan Publik
-        Menu::create([
+        // Menu 5: Layanan Publik (Induk dengan Submenu)
+        $menuLayanan = Menu::create([
             'nama_menu' => 'Layanan Publik',
             'slug' => 'layanan',
             'tipe' => 'module',
             'url' => '/layanan',
             'parent_id' => null,
             'urutan' => 5,
+            'status' => true,
+        ]);
+
+        Menu::create([
+            'nama_menu' => 'Aplikasi Pelayanan Simpel',
+            'slug' => 'aplikasi-pelayanan-simpel',
+            'tipe' => 'module',
+            'url' => '/layanan/simpel',
+            'parent_id' => $menuLayanan->id,
+            'urutan' => 1,
+            'status' => true,
+        ]);
+
+        Menu::create([
+            'nama_menu' => 'Standar Pelayanan (PATEN)',
+            'slug' => 'standar-pelayanan-paten',
+            'tipe' => 'module',
+            'url' => '/layanan',
+            'parent_id' => $menuLayanan->id,
+            'urutan' => 2,
             'status' => true,
         ]);
 
@@ -503,6 +523,12 @@ class DatabaseSeeder extends Seeder
             'parent_id' => null,
             'urutan' => 9,
             'status' => true,
+        ]);
+
+        // 11. Master Data, 6 Peran, & Data Operasional Simpel
+        $this->call([
+            SimpelSeeder::class,
+            SimpelOperationalSeeder::class,
         ]);
     }
 }

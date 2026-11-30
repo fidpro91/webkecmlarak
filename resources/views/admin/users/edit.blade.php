@@ -43,8 +43,14 @@
                 <div>
                     <label for="role" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Hak Akses (Role) *</label>
                     <select name="role" id="role" required class="w-full text-xs rounded-xl border-slate-200 focus:border-emerald-500 focus:ring-emerald-500">
-                        <option value="admin" {{ old('role', $user->role) === 'admin' ? 'selected' : '' }}>Admin Operator (Biasa)</option>
-                        <option value="super_admin" {{ old('role', $user->role) === 'super_admin' ? 'selected' : '' }}>Super Administrator</option>
+                        <option value="admin" {{ old('role', $user->role) === 'admin' ? 'selected' : '' }}>Admin Website (Operator)</option>
+                        <option value="super_admin" {{ old('role', $user->role) === 'super_admin' ? 'selected' : '' }}>Super Admin Website</option>
+                        <option value="admin_simpel" {{ old('role', $user->role) === 'admin_simpel' ? 'selected' : '' }}>Pengelola Sistem Simpel</option>
+                        <option value="camat" {{ old('role', $user->role) === 'camat' ? 'selected' : '' }}>Camat Mlarak (Simpel)</option>
+                        <option value="sekcam" {{ old('role', $user->role) === 'sekcam' ? 'selected' : '' }}>Sekretaris Kecamatan (Simpel)</option>
+                        <option value="kasi_pelayanan" {{ old('role', $user->role) === 'kasi_pelayanan' ? 'selected' : '' }}>Kasi Pelayanan Masyarakat (Simpel)</option>
+                        <option value="petugas_loket" {{ old('role', $user->role) === 'petugas_loket' ? 'selected' : '' }}>Petugas Pelayanan Simpel (Loket)</option>
+                        <option value="pengelola_pengaduan" {{ old('role', $user->role) === 'pengelola_pengaduan' ? 'selected' : '' }}>Tim SKM &amp; Pengelola Pengaduan (Simpel)</option>
                     </select>
                 </div>
             </div>

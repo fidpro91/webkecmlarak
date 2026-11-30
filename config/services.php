@@ -36,4 +36,9 @@ return [
         'model' => env('GEMINI_MODEL', 'gemini-3.5-flash-lite'),
     ],
 
+    'wara' => [
+        'base_url' => env('WARA_BASE_URL', 'https://rakaca.ponorogo.go.id'),
+        'token' => env('WARA_API_TOKEN', ''),
+    ],
+
 ];

@@ -32,7 +32,7 @@ class UserController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'string', 'lowercase', 'email', 'max:255', 'unique:users,email'],
             'password' => ['required', Password::defaults()],
-            'role' => ['required', 'in:admin,super_admin'],
+            'role' => ['required', 'in:admin,super_admin,admin_simpel,camat,sekcam,kasi_pelayanan,petugas_loket,pengelola_pengaduan,verifikator_simpel'],
             'photo' => ['nullable', 'image', 'mimes:jpg,jpeg,png,webp', 'max:10240'],
         ]);
 
@@ -63,7 +63,7 @@ class UserController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'string', 'lowercase', 'email', 'max:255', Rule::unique('users')->ignore($user->id)],
             'password' => ['nullable', Password::defaults()],
-            'role' => ['required', 'in:admin,super_admin'],
+            'role' => ['required', 'in:admin,super_admin,admin_simpel,camat,sekcam,kasi_pelayanan,petugas_loket,pengelola_pengaduan,verifikator_simpel'],
             'photo' => ['nullable', 'image', 'mimes:jpg,jpeg,png,webp', 'max:10240'],
         ]);
 
