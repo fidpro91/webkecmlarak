@@ -87,12 +87,6 @@
                 </div>
 
                 <div>
-                    <label class="block font-bold text-slate-700 mb-1">Email Pemohon (Opsional)</label>
-                    <input type="email" name="email" value="{{ old('email') }}" placeholder="email@contoh.com"
-                           class="w-full rounded-xl border-slate-200 py-2.5 px-3 text-sm">
-                </div>
-
-                <div>
                     <label class="block font-bold text-slate-700 mb-1">Asal Desa / Kelurahan <span class="text-rose-500">*</span></label>
                     <select name="desa_pilihan" required class="w-full rounded-xl border-slate-200 py-2.5 px-3 font-semibold text-xs">
                         <option value="">-- Pilih Desa di Kec. Mlarak --</option>

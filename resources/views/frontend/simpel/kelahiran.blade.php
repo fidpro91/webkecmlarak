@@ -86,13 +86,6 @@
                     </div>
 
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-1">Email (Opsional)</label>
-                        <input type="email" name="email" maxlength="120"
-                               placeholder="nama@email.com"
-                               class="w-full rounded-xl border-slate-200 text-xs sm:text-sm py-2.5 px-3.5 focus:border-emerald-500 focus:ring-emerald-500">
-                    </div>
-
-                    <div>
                         <label class="block text-xs font-bold text-slate-700 mb-1">Desa Domisili *</label>
                         <select name="desa_pilihan" x-model="desaPilihan" required
                                 class="w-full rounded-xl border-slate-200 text-xs sm:text-sm py-2.5 px-3.5 focus:border-emerald-500 focus:ring-emerald-500">
@@ -602,7 +595,7 @@ document.addEventListener('alpine:init', () => {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         },
         stepForField(field) {
-            if (['nik', 'nama', 'no_hp', 'email', 'desa_pilihan', 'desa_lain', 'alamat', 'rt', 'rw', 'hubungan_pemohon', 'desa_pengantar_id', 'no_surat_pengantar_desa', 'tanggal_surat_pengantar'].includes(field)) return 1;
+            if (['nik', 'nama', 'no_hp', 'desa_pilihan', 'desa_lain', 'alamat', 'rt', 'rw', 'hubungan_pemohon', 'desa_pengantar_id', 'no_surat_pengantar_desa', 'tanggal_surat_pengantar'].includes(field)) return 1;
             if (['nama_bayi', 'jenis_kelamin', 'tempat_lahir', 'tanggal_lahir', 'jam_lahir', 'anak_ke', 'berat_gram', 'panjang_cm', 'tempat_dilahirkan', 'penolong_kelahiran', 'no_surat_nakes', 'tanggal_surat_nakes'].includes(field)) return 2;
             if (['no_kk', 'status_perkawinan_ortu', 'nama_ibu', 'nik_ibu', 'nama_ayah', 'nik_ayah', 'no_akta_perkawinan', 'saksi1_nama', 'saksi1_nik', 'saksi2_nama', 'saksi2_nik'].includes(field)) return 3;
             if (field.startsWith('dokumen')) return 4;

@@ -10,7 +10,6 @@ window.simpelFormMixin = function (config) {
             nik: '',
             nama: '',
             no_hp: '',
-            email: '',
             desa_pilihan: '',
             desa_lain: '',
             alamat: '',

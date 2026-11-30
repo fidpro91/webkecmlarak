@@ -13,11 +13,12 @@ use App\Models\TindakLanjut;
 use App\Models\User;
 use App\Models\Village;
 use Carbon\Carbon;
-use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Tests\TestCase;
 
 class SimpelOperationalAndAccountabilityTest extends TestCase
 {
+    use DatabaseTransactions;
     protected function setUp(): void
     {
         parent::setUp();
@@ -173,7 +174,8 @@ class SimpelOperationalAndAccountabilityTest extends TestCase
 
         $this->actingAs($verifier)->get(route('simpel.admin.loket.create'))
             ->assertStatus(200)
-            ->assertSee('Input Pendaftaran Berkas (Loket PATEN)');
+            ->assertSee('Input Pendaftaran Berkas (Loket PATEN)')
+            ->assertDontSee('name="email"', false);
 
         $payload = [
             'jenis_layanan_id' => $layanan->id,

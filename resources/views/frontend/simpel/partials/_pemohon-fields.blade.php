@@ -31,14 +31,6 @@
     </div>
 
     <div>
-        <label class="block text-xs font-bold text-slate-700 mb-1">Email <span class="text-slate-400 font-normal">(Opsional)</span></label>
-        <input type="email" name="email" x-model="form.email" maxlength="120"
-               placeholder="nama@contoh.com"
-               class="w-full rounded-xl border-slate-200 text-xs sm:text-sm py-2.5 px-3.5 focus:border-emerald-500 focus:ring-emerald-500">
-        <p x-show="fieldError('email')" x-text="fieldError('email')" class="text-rose-600 text-[11px] mt-1"></p>
-    </div>
-
-    <div>
         <label class="block text-xs font-bold text-slate-700 mb-1">Desa / Kelurahan Domisili *</label>
         <select name="desa_pilihan" x-model="form.desa_pilihan" required
                 class="w-full rounded-xl border-slate-200 text-xs sm:text-sm py-2.5 px-3.5 focus:border-emerald-500 focus:ring-emerald-500">

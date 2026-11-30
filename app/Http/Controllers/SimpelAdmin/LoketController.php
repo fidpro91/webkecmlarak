@@ -38,7 +38,6 @@ class LoketController extends Controller
             'nik' => ['required', 'digits:16'],
             'nama' => ['required', 'string', 'max:120'],
             'no_hp' => ['required', 'string', 'min:9', 'max:20', 'regex:/^(\+62|62|08)[0-9]{7,15}$/'],
-            'email' => ['nullable', 'email', 'max:120'],
             'desa_pilihan' => ['required', 'string'],
             'desa_lain' => ['required_if:desa_pilihan,luar_mlarak', 'nullable', 'string', 'max:100'],
             'alamat' => ['required', 'string', 'max:255'],

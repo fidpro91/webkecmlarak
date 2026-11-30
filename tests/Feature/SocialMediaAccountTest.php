@@ -4,11 +4,12 @@ namespace Tests\Feature;
 
 use App\Models\SocialMediaAccount;
 use App\Models\User;
-use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Tests\TestCase;
 
 class SocialMediaAccountTest extends TestCase
 {
+    use DatabaseTransactions;
     private function createAdmin(): User
     {
         return User::factory()->create([
