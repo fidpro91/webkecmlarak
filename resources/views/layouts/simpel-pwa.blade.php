@@ -31,6 +31,8 @@
 
     @yield('content')
 
+    @include('frontend.simpel.partials._mobile-upload-picker')
+
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {

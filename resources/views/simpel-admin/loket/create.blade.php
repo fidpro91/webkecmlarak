@@ -165,7 +165,7 @@
                             <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1">
                                 <span class="font-mono text-[10px] font-bold text-indigo-800">{{ $sy->kode }}</span>
                                 <span class="font-semibold text-slate-800 block text-[11px]">{{ $sy->nama }}</span>
-                                <input type="file" name="dokumen[{{ $sy->kode }}]" :disabled="selectedLayanan !== {{ $lay->id }}" accept=".pdf,.jpg,.jpeg,.png" class="w-full text-[10px] text-slate-500">
+                                <input type="file" name="dokumen[{{ $sy->kode }}]" :disabled="selectedLayanan !== {{ $lay->id }}" accept="image/*,application/pdf" class="w-full text-[10px] text-slate-500">
                             </div>
                         @endforeach
                     </div>

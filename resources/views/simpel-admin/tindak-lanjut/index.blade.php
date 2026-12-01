@@ -226,7 +226,7 @@
                                                 </div>
                                                 <div>
                                                     <label class="block text-[10px] font-bold text-slate-600 mb-0.5">Unggah Bukti (PDF/JPG/PNG)</label>
-                                                    <input type="file" name="bukti" class="w-full text-[10px]">
+                                                    <input type="file" name="bukti" accept="image/*,application/pdf" class="w-full text-[10px]">
                                                 </div>
                                                 <button type="submit" class="w-full py-1.5 rounded-xl bg-indigo-950 text-white font-bold text-xs hover:bg-indigo-900 cursor-pointer">
                                                     Simpan Realisasi

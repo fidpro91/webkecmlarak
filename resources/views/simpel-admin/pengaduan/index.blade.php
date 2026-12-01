@@ -48,7 +48,7 @@
                             </div>
                             <input type="text" name="nomor_registrasi" placeholder="No. Reg Terkait (SLY-... opsional)" class="w-full rounded-xl border-slate-200 text-xs py-1.5 px-2.5 font-mono">
                             <textarea name="isi" rows="3" required placeholder="Ringkasan pengaduan / saran warga..." class="w-full rounded-xl border-slate-200 text-xs p-2.5"></textarea>
-                            <input type="file" name="lampiran" class="w-full text-[11px]">
+                            <input type="file" name="lampiran" accept="image/*,application/pdf" class="w-full text-[11px]">
                             <button type="submit" class="w-full py-2 rounded-xl bg-indigo-950 hover:bg-indigo-900 text-white font-extrabold text-xs cursor-pointer">
                                 Terbitkan Tiket Pengaduan
                             </button>

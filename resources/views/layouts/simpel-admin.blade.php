@@ -330,6 +330,8 @@
         @yield('content')
     </main>
 
+    @include('frontend.simpel.partials._mobile-upload-picker')
+
     @stack('scripts')
 </body>
 </html>

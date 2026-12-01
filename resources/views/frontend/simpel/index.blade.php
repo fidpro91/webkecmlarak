@@ -438,7 +438,7 @@ $statusLifecycle = [
                                                 <span class="text-[10px] font-bold text-amber-700" x-text="'Versi ' + doc.versi"></span>
                                             </div>
                                             <p class="text-[11px] text-rose-700" x-text="'Catatan petugas: ' + (doc.catatan || '-')"></p>
-                                            <input type="file" :name="'dokumen[' + doc.kode + ']'" accept=".pdf,.jpg,.jpeg,.png" required
+                                            <input type="file" :name="'dokumen[' + doc.kode + ']'" accept="image/*,application/pdf" required
                                                    class="w-full text-xs text-slate-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-amber-500 file:text-slate-950 file:font-bold">
                                         </div>
                                     </template>
@@ -643,7 +643,7 @@ $statusLifecycle = [
                                 </div>
                                 <div>
                                     <label class="block font-bold text-slate-700 mb-1">Lampiran Foto / PDF (Maks. 5 MB)</label>
-                                    <input type="file" name="lampiran" class="w-full text-[11px] text-slate-500 file:mr-2 file:py-1 file:px-2.5 file:rounded-xl file:border-0 file:bg-slate-200 file:text-slate-800 file:text-[10px] file:font-bold">
+                                    <input type="file" name="lampiran" accept="image/*,application/pdf" class="w-full text-[11px] text-slate-500 file:mr-2 file:py-1 file:px-2.5 file:rounded-xl file:border-0 file:bg-slate-200 file:text-slate-800 file:text-[10px] file:font-bold">
                                 </div>
                             </div>
 

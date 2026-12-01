@@ -232,7 +232,7 @@
                         </div>
                         <input type="file"
                                name="dokumen[{{ $syarat->kode }}]"
-                               accept=".pdf,.jpg,.jpeg,.png"
+                               accept="image/*,application/pdf"
                                {{ $syarat->wajib ? 'required' : '' }}
                                class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:bg-[#5c0c16] file:text-white file:text-xs file:font-bold hover:file:bg-[#7a1220] cursor-pointer">
                         <p x-show="fieldError('dokumen.{{ $syarat->kode }}')" x-text="fieldError('dokumen.{{ $syarat->kode }}')" class="text-rose-600 text-[11px]"></p>

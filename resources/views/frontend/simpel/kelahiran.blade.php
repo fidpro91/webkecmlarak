@@ -404,7 +404,7 @@
 
                             <input type="file"
                                    name="dokumen[{{ $syarat->kode }}]"
-                                   accept=".pdf,.jpg,.jpeg,.png"
+                                   accept="image/*,application/pdf"
                                    @if($syarat->wajib) required
                                    @elseif($isConditionallyRequired) :required="statusPerkawinan === 'tercatat'"
                                    @endif

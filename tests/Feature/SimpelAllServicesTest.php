@@ -87,7 +87,11 @@ class SimpelAllServicesTest extends TestCase
         foreach ([$klh, $kk, $pnd, $kmt, $dsn, $sktm, $lgs] as $pageResponse) {
             $pageResponse->assertDontSee('Gratis')
                 ->assertDontSee('Enkripsi NIK')
-                ->assertDontSee('name="email"', false);
+                ->assertDontSee('name="email"', false)
+                ->assertSee('accept="image/*,application/pdf"', false)
+                ->assertSee('Ambil dari Kamera')
+                ->assertSee('Buka Galeri Ponsel')
+                ->assertSee('capture="environment"', false);
         }
 
         // Landing portal exposes form_url for all 7 services without Gratis label
