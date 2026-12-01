@@ -18,3 +18,4 @@ yarn-error.log
 /.idea
 /.vscode
 /doc
+/node_modules.zip
